@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Dogok",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Dogok",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "Dogok",
+  "description": "Dogok engine"
+}
